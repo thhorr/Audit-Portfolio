@@ -1,6 +1,0 @@
-Date: 22/04/2026
-Time: 11:00 AM IST
-Attempted Immunefi Submission: Yes
-Error Received: Cannot Submit Bug due to ZK Passport KYC verification.
-Bug Title: Globally Shared Verifier Can Be Permanently Nullified By A Single Dispute Game, Causing Protocol-Wide Proof            Verification DoS
-Affected Scope: https://github.com/base/contracts/blob/main/src/multiproof/AggregateVerifier.sol
