@@ -14,9 +14,10 @@ For private security reviews or consulting, please reach out to me on :
 
 ## 🏆 Audit Contests
 
-| Contest/Bug Bounty | Platform | Protocol Type | Result | Reports |
-| --- | --- | --- | --- | --- |
-| **[Revert Finance - StableSwap Hooks](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview)** | Cantina | AMM | 🥇 57th | **[Link](cantina/2026-05-Revert_Stable%20_Swap_Hooks_Report.md)** |
+| Contest/Bug Bounty | Platform | Protocol Type | Result | High | Medium | Low | Info | Reports |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | 
+| **[Revert Finance - StableSwap Hooks](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview)** | Cantina | AMM | 🥇 57th | - | 1 | - | - |**[Link](Cantina/2026-05-Revert_Stable%20_Swap_Hooks_Report.md)** |
+| **[RAIN](https://hackenproof.com/audit-programs/rain-usdr-smart-contract-audit-contest-sept-2026)** | HackenProof | Prediction Market | - | 1 | 1 | - | 1 |**[Link](HackenProof/Rain_USDR_Report.pdf)** |
 
 
 ## 🔬 Contest Findings Archive
