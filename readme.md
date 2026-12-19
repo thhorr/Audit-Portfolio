@@ -17,8 +17,8 @@ For private security reviews or consulting, please reach out to me on :
 | Contest/Bug Bounty | Platform | Protocol Type | Result | High | Medium | Low | Info | Reports |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | 
 | **[RAIN](https://hackenproof.com/audit-programs/rain-usdr-smart-contract-audit-contest-sept-2026)** | HackenProof | Prediction Market | - | 1 | 1 | - | 1 |**[Link](HackenProof/Rain_USDR_Report.pdf)** |
-| **[Revert Finance - Revert v4lend](https://cantina.xyz/code/e275368c-547d-4d91-a418-053ad31082a8/overview)** | Cantina | AMM & Lending | - | - | 1 | - | - |**[Link](Cantina/finding-2177-withdrawal-of-settled-supply-does-not-reduce-the-d.md)** |
-| **[Revert Finance - StableSwap Hooks](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview)** | Cantina | AMM | 🥇 57th | - | 1 | - | - |**[Link](Cantina/2026-05-Revert_Stable%20_Swap_Hooks_Report.md)** |
+| **[Revert Finance - Revert v4lend](https://cantina.xyz/code/e275368c-547d-4d91-a418-053ad31082a8/overview)** | Cantina | AMM & Lending | - | - | 1 | - | - |**[Link](cantina/finding-2177-withdrawal-of-settled-supply-does-not-reduce-the-d.md)** |
+| **[Revert Finance - StableSwap Hooks](https://cantina.xyz/code/e55ee7b9-6c99-42f8-8338-39f3dd134ef3/overview)** | Cantina | AMM | 🥇 57th | - | 1 | - | - |**[Link](cantina/2026-05-Revert_Stable%20_Swap_Hooks_Report.md)** |
 
 
 
